@@ -1,0 +1,9 @@
+{
+  "frontend/src/App.tsx": "Main application component that renders the hero section, fetches educational content from the backend, and displays forest facts, threats, and actions in organized sections with loading and error states.",
+  "frontend/src/components/SiteHeader.tsx": "Sticky header component displaying the app logo, title \"Forest Guardian\", and tagline with a clean, minimal design.",
+  "frontend/src/components/ForestSection.tsx": "Reusable section component that renders a grid of cards for facts, threats, or actions with variant-specific icons, colors, and styling.",
+  "frontend/src/hooks/useEducationalContent.ts": "React Query hook that fetches all educational content (facts, threats, actions) from the backend actor with caching and error handling.",
+  "frontend/src/index.css": "Global styles with a forest-inspired OKLCH color system featuring greens and earth tones for both light and dark modes, avoiding blue/purple dominance.",
+  "frontend/tailwind.config.js": "Tailwind configuration extended with custom forest color tokens (dark, medium, light, lightest, accent) and Inter font family for consistent typography.",
+  "frontend/index.html": "HTML entry point with favicon, meta tags, and semantic structure for the forest-learning application."
+}

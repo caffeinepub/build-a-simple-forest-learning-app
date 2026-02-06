@@ -1,0 +1,112 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --radius: 0.75rem;
+        
+        /* Forest-inspired color palette - Light mode */
+        --background: 0.98 0.01 140;
+        --foreground: 0.25 0.02 140;
+        
+        --card: 1 0 0;
+        --card-foreground: 0.25 0.02 140;
+        
+        --popover: 1 0 0;
+        --popover-foreground: 0.25 0.02 140;
+        
+        /* Primary: Deep forest green */
+        --primary: 0.42 0.08 155;
+        --primary-foreground: 0.98 0.01 140;
+        
+        /* Secondary: Soft sage */
+        --secondary: 0.88 0.03 145;
+        --secondary-foreground: 0.35 0.04 150;
+        
+        --muted: 0.92 0.02 140;
+        --muted-foreground: 0.52 0.02 140;
+        
+        /* Accent: Warm earth tone */
+        --accent: 0.65 0.12 65;
+        --accent-foreground: 0.98 0.01 140;
+        
+        --destructive: 0.577 0.245 27.325;
+        --destructive-foreground: 0.985 0 0;
+        
+        --border: 0.88 0.02 140;
+        --input: 0.88 0.02 140;
+        --ring: 0.42 0.08 155;
+        
+        /* Forest theme colors */
+        --forest-dark: 0.32 0.06 150;
+        --forest-medium: 0.52 0.09 155;
+        --forest-light: 0.72 0.06 145;
+        --forest-lightest: 0.92 0.03 140;
+        --forest-accent: 0.58 0.14 55;
+        
+        --chart-1: 0.52 0.09 155;
+        --chart-2: 0.65 0.12 65;
+        --chart-3: 0.72 0.06 145;
+        --chart-4: 0.58 0.14 55;
+        --chart-5: 0.42 0.08 155;
+    }
+
+    .dark {
+        --background: 0.18 0.02 140;
+        --foreground: 0.95 0.01 140;
+        
+        --card: 0.22 0.02 145;
+        --card-foreground: 0.95 0.01 140;
+        
+        --popover: 0.22 0.02 145;
+        --popover-foreground: 0.95 0.01 140;
+        
+        /* Primary: Lighter forest green for dark mode */
+        --primary: 0.68 0.08 150;
+        --primary-foreground: 0.18 0.02 140;
+        
+        --secondary: 0.28 0.03 145;
+        --secondary-foreground: 0.95 0.01 140;
+        
+        --muted: 0.28 0.02 140;
+        --muted-foreground: 0.65 0.02 140;
+        
+        --accent: 0.55 0.10 60;
+        --accent-foreground: 0.95 0.01 140;
+        
+        --destructive: 0.60 0.20 25;
+        --destructive-foreground: 0.95 0.01 140;
+        
+        --border: 0.28 0.02 140;
+        --input: 0.28 0.02 140;
+        --ring: 0.68 0.08 150;
+        
+        /* Forest theme colors - Dark mode */
+        --forest-dark: 0.15 0.03 150;
+        --forest-medium: 0.48 0.08 155;
+        --forest-light: 0.68 0.08 150;
+        --forest-lightest: 0.88 0.04 145;
+        --forest-accent: 0.62 0.12 50;
+        
+        --chart-1: 0.68 0.08 150;
+        --chart-2: 0.62 0.12 50;
+        --chart-3: 0.55 0.10 60;
+        --chart-4: 0.48 0.08 155;
+        --chart-5: 0.58 0.09 145;
+    }
+
+    * {
+        @apply border-border;
+    }
+    
+    body {
+        @apply bg-background text-foreground;
+        font-feature-settings: "rlig" 1, "calt" 1;
+    }
+    
+    h1, h2, h3, h4, h5, h6 {
+        @apply font-bold;
+        letter-spacing: -0.02em;
+    }
+}

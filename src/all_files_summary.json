@@ -1,0 +1,17 @@
+{
+  "backend/main.mo": "Defines forest facts, threats, and actions and exposes a query to return all educational content.",
+  "feature_evidence.json": "Lists implemented features, related files, components, and test coverage for the project.",
+  "frontend-file-summaries.txt": "Provides short descriptions of various frontend files and their roles in the application.",
+  "frontend/index.css": "Defines global Tailwind-based styles and a forest-themed OKLCH color system for light and dark modes.",
+  "frontend/index.html": "HTML entry point setting metadata, favicon, and mounting the React application.",
+  "frontend/src/App.tsx": "Main React component rendering the hero section, loading/error states, and forest content sections fetched from the backend.",
+  "frontend/src/components/ForestSection.tsx": "Reusable section component that displays themed card grids for facts, threats, or actions.",
+  "frontend/src/components/SiteHeader.tsx": "Sticky header with logo, title, and tagline for the Forest Guardian app.",
+  "frontend/src/hooks/useActor.ts": "React hook that creates and caches a backend actor, updating when identity changes.",
+  "frontend/src/hooks/useEducationalContent.ts": "React Query hook fetching all educational content from the backend actor with caching.",
+  "frontend/src/hooks/useInternetIdentity.ts": "Provides a React context and provider for Internet Identity authentication, handling identity loading, login, logout, and status tracking.",
+  "frontend/src/index.css": "Defines Tailwind base styles and a forest-themed OKLCH color system for both light and dark modes.",
+  "frontend/src/main.tsx": "Bootstraps the React app, wrapping it with React Query and Internet Identity providers.",
+  "frontend/tailwind.config.js": "Configures Tailwind with custom forest-themed colors, animations, typography, and plugins.",
+  "project_state.json": "Describes the project’s state, features, requirements, and pending feature requests for a forest-learning app."
+}

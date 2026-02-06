@@ -1,0 +1,116 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Forest Learning App (Single-Page, Themed, Backend-Fetched Content)",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Build a single-page forest-learning UI with four readable, mobile-friendly sections using clear headings and card-based layouts.",
+      "acceptanceCriteria": [
+        "App loads to a single main page with the four sections (Hero, Forest Facts, Threats, How You Can Help).",
+        "Layout is responsive (works on narrow mobile widths without overflow).",
+        "Each section renders at least 5 items (facts/threats/actions) in readable cards or list items."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "create",
+          "description": "Create the single-page layout containing the Hero, Forest Facts, Threats to Forests, and How You Can Help sections. Use the shadcn-ui components (e.g., Card, Button, Separator) to provide consistent card-based layouts and section structure. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/ForestSection.tsx",
+          "operation": "create",
+          "description": "Add a reusable section component to render a heading/description and a responsive grid/list of content cards (used by Facts/Threats/Actions). Use shadcn-ui Card components to ensure consistent, readable cards. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/SiteHeader.tsx",
+          "operation": "create",
+          "description": "Add a lightweight header/branding component for the single-page layout (includes app name and icon placement). Use shadcn-ui Button (if needed) for any CTA styling consistency. Verify the component's usage instructions before implementing."
+        }
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "summary": "Fetch educational content from the backend using the existing actor pattern and React Query, with loading and error states.",
+      "acceptanceCriteria": [
+        "While content is loading, the UI shows a visible loading state.",
+        "If the backend call fails, the UI shows an English error message and does not crash.",
+        "On success, the UI renders the backend-provided facts, threats, and actions."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/lib/backendActor.ts",
+          "operation": "create",
+          "description": "Implement a small frontend helper that obtains/creates the typed backend actor instance using the existing core-infrastructure actor pattern, exposing a method that can call getAllEducationalContent()."
+        },
+        {
+          "path": "frontend/src/hooks/useEducationalContent.ts",
+          "operation": "create",
+          "description": "Create a React Query hook that calls backendActor.getAllEducationalContent() and returns loading/error/success state for consumption by the UI."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Wire the React Query hook into the page: show a visible loading state while fetching; show an English error message on failure; on success, render facts/threats/actions from the backend response into the relevant sections (ensuring at least 5 items per section render)."
+        }
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "summary": "Apply a coherent forest/nature-inspired visual theme across the app (no blue/purple-dominant palette) with consistent typography, spacing, and component styling.",
+      "acceptanceCriteria": [
+        "UI uses a consistent forest/nature-inspired palette (e.g., greens, earth tones) and consistent typography.",
+        "Buttons/cards/section headers share a consistent style system (spacing, borders, shadows).",
+        "No blue/purple-dominant theme is used."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "create",
+          "description": "Define the app theme tokens and global base styles using Tailwind conventions (including shadcn-style CSS variables) with greens/earth tones (avoid blue/purple dominance) and consistent typography/spacing defaults."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Apply consistent Tailwind utility styling for section spacing, headings, and card grids (responsive), ensuring a unified style system across all sections."
+        },
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Adjust Tailwind theme extensions only as needed to support the forest/nature theme (e.g., additional earth-tone semantic tokens or typography defaults) while keeping styling consistent and avoiding blue/purple dominance."
+        }
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "summary": "Add and render generated static image assets (hero banner and app icon) from frontend/public/assets/generated.",
+      "acceptanceCriteria": [
+        "Generated images are present under frontend/public/assets/generated and referenced by the UI.",
+        "Hero section displays the hero banner image.",
+        "App displays the app icon (e.g., in header/branding area or favicon if supported by the template)."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/public/assets/generated/forest-hero.dim_1600x600.png",
+          "operation": "create",
+          "description": "Add the generated hero banner illustration asset at this exact path/filename so the UI can render it as a static public asset."
+        },
+        {
+          "path": "frontend/public/assets/generated/forest-icon.dim_512x512.png",
+          "operation": "create",
+          "description": "Add the generated app icon asset at this exact path/filename so the UI can render it as a static public asset and optionally use it as a favicon."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Render frontend/public/assets/generated/forest-hero.dim_1600x600.png prominently in the Hero section (responsive image behavior) and render frontend/public/assets/generated/forest-icon.dim_512x512.png in the header/branding area."
+        },
+        {
+          "path": "frontend/index.html",
+          "operation": "modify",
+          "description": "Wire the app icon into the document head as a favicon using frontend/public/assets/generated/forest-icon.dim_512x512.png."
+        }
+      ]
+    }
+  ]
+}

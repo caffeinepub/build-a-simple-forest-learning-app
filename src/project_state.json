@@ -1,0 +1,62 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "A simple app focused on learning about forests (forest facts/education).",
+  "architectural_notes": [],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- Forest canopy hero illustration, soft painterly style with sunlight rays and layered trees (forest-hero.dim_1600x600.png)\n- Minimal app icon: stylized leaf + tree silhouette, flat design, earth-tone palette (forest-icon.dim_512x512.png)",
+  "existing_features": [
+    {
+      "id": "feature-create-a-simple-forest-learning-ui-with-a-single-page-layout-that-includes-1-a-hero-section-introducing-the-app-2-a-forest-facts-section-3-a-threats-to-forests-section-and-4-a-how-you-can-help-section-content-should-be-easy-to-read-mobile-friendly-and-use-clear-headings-and-card-based-layout",
+      "title": "Create a simple forest-learning UI with a single-page layout that includes: (1) a hero section introducing the app, (2) a \"Forest Facts\" section, (3) a \"Threats to Forests\" section, and (4) a \"How You Can Help\" section. Content should be easy to read, mobile-friendly, and use clear headings and card-based layout.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-connect-the-frontend-to-the-backend-using-the-existing-actor-pattern-and-react-query-to-fetch-the-educational-content-show-a-loading-state-while-fetching-and-show-an-error-message-if-the-fetch-fails",
+      "title": "Connect the frontend to the backend using the existing actor pattern and React Query to fetch the educational content, show a loading state while fetching, and show an error message if the fetch fails.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-define-and-apply-a-coherent-visual-theme-for-the-app-colors-typography-spacing-and-component-styling-appropriate-for-a-nature-forest-education-app-and-apply-it-consistently-across-all-sections-do-not-use-a-blue-purple-dominant-palette",
+      "title": "Define and apply a coherent visual theme for the app (colors, typography, spacing, and component styling) appropriate for a nature/forest education app, and apply it consistently across all sections. Do not use a blue/purple-dominant palette.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-generated-static-image-assets-for-the-app-and-render-them-in-the-ui-served-from-frontend-public-assets-generated-including-a-hero-banner-illustration-and-an-app-icon",
+      "title": "Add generated static image assets for the app and render them in the UI (served from frontend/public/assets/generated), including a hero banner illustration and an app icon.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Build a simple forest-learning app (basic educational content about forests).",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Implement backend canister data structures and query methods to serve educational content for the app, including lists for forest facts, threats to forests, and actions users can take. Provide at minimum one query method that returns all content needed for the UI in a single response.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "status": "pending"
+    }
+  ],
+  "projectName": "Build a simple forest-learning app",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}
